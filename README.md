@@ -1,3 +1,5 @@
+> **Source-Available Portfolio (All Rights Reserved)** — Source code is publicly visible solely for technical portfolio review and authorship verification (milkydev.xyz / Inflexus.world). Copying, compiling for deployment, running on third-party servers, redistribution, and AI/LLM-assisted adaptation are prohibited. [Full terms](https://inflexus.world/abuse).
+
 <p align="center"><img src="assets/icon.png" width="128" height="128" alt="Soft Dream Shaders icon"></p>
 
 <h1 align="center">Soft Dream Shaders</h1>
@@ -6,7 +8,6 @@
 
 <p align="center">
   <a href="https://github.com/milkycloud-dev/soft-dream-shaders/actions/workflows/build.yml"><img src="https://github.com/milkycloud-dev/soft-dream-shaders/actions/workflows/build.yml/badge.svg" alt="Build"></a>
-  <a href="https://github.com/milkycloud-dev/soft-dream-shaders/releases/latest"><img src="https://img.shields.io/github/v/release/milkycloud-dev/soft-dream-shaders" alt="Release"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-proprietary-lightgrey" alt="License: proprietary"></a>
 </p>
 
@@ -39,16 +40,6 @@ It uses per-vertex lighting without shadow maps, which keeps it fast. Deferred p
 - Any GPU that runs Minecraft 1.21 with Iris; the programs are GLSL 1.20
 - The `MEDIUM` profile is recommended; `POTATO` is available for weak GPUs
 
-### Installation
-
-1. Download `soft-dream-shaders-<version>.zip` from [Releases](https://github.com/milkycloud-dev/soft-dream-shaders/releases).
-2. Put the zip into `shaderpacks/` of your game folder without unpacking.
-3. Iris: Video Settings, Shader Packs, select Soft Dream Shaders.
-
-### Releases
-
-Every tag `v*` is packed by GitHub Actions from `shaders/` and published in [Releases](../../releases). The pack log of each release is public, so every zip can be traced to its commit.
-
 ### Known limitations
 
 - No shadow maps. Blocks do not cast shadows on each other beyond vanilla ambient occlusion.
@@ -57,7 +48,8 @@ Every tag `v*` is packed by GitHub Actions from `shaders/` and published in [Rel
 
 ### License
 
-Proprietary, all rights reserved, for the changes made in this repository. The DreamLight base belongs to its authors. `shaders/global/post/cas.glsl` contains AMD FidelityFX CAS under its MIT license. Full terms: [LICENSE](LICENSE).
+View only. See [LICENSE](LICENSE) and [upstream notices](NOTICE-PATCHES.md).
+
 
 <a id="русский"></a>
 
@@ -86,16 +78,6 @@ Proprietary, all rights reserved, for the changes made in this repository. The D
 - Любая видеокарта, на которой идёт Minecraft 1.21 с Iris; программы на GLSL 1.20
 - Рекомендуется профиль `MEDIUM`; для слабых видеокарт есть `POTATO`
 
-### Установка
-
-1. Скачать `soft-dream-shaders-<версия>.zip` из [Releases](https://github.com/milkycloud-dev/soft-dream-shaders/releases).
-2. Положить zip в папку `shaderpacks/` игры, не распаковывая.
-3. Iris: «Настройки графики», «Шейдеры», выбрать Soft Dream Shaders.
-
-### Релизы
-
-Каждый тег `v*` упаковывается из `shaders/` в GitHub Actions и публикуется в [Releases](../../releases). Лог упаковки каждого релиза открыт, так что любой zip можно сверить с его коммитом.
-
 ### Известные ограничения
 
 - Карт теней нет. Блоки не отбрасывают тени друг на друга, кроме ванильного затенения углов.
@@ -104,4 +86,4 @@ Proprietary, all rights reserved, for the changes made in this repository. The D
 
 ### Лицензия
 
-Проприетарная, все права защищены, на изменения из этого репозитория. Основа DreamLight принадлежит её авторам. В `shaders/global/post/cas.glsl` находится AMD FidelityFX CAS под лицензией MIT. Полный текст: [LICENSE](LICENSE).
+Только для ознакомления. См. [условия](LICENSE) и [права авторов исходных компонентов](NOTICE-PATCHES.md).
